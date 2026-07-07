@@ -14,4 +14,4 @@ RUN pip install --no-cache-dir -r requirements.txt
 COPY . .
 
 # Default command
-CMD ["sh", "-c", "python run.py --input data.csv --config config.yaml --output metrics.json --log-file run.log && cat metrics.json"]
+CMD ["python", "run.py", "--input", "data.csv", "--config", "config.yaml", "--output", "metrics.json", "--log-file", "run.log"]
